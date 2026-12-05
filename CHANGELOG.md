@@ -1,5 +1,22 @@
 # Changelog
 
+## [3.0.0](https://github.com/Coalfire-CF/terraform-azurerm-automation-account/compare/v2.0.0...v3.0.0) (2026-12-05)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** terraform-azurerm-diagnostics v3 renames diagnostic setting resources and setting names. Existing deployments destroy and recreate their diagnostic settings on apply, with a short gap in log streaming. Requires Terraform >= 1.16.6 and azurerm ~> 5.10.
+
+### Miscellaneous
+
+* **deps:** bump terraform-azurerm-diagnostics to 3.0.0 ([#112](https://github.com/Coalfire-CF/terraform-azurerm-automation-account/issues/112)) ([edea3cc](https://github.com/Coalfire-CF/terraform-azurerm-automation-account/commit/edea3ccd73164669d4773b3b346079e11bbad413))
+* **deps:** bump the org-actions group across 1 directory with 7 updates ([#117](https://github.com/Coalfire-CF/terraform-azurerm-automation-account/issues/117)) ([be7869d](https://github.com/Coalfire-CF/terraform-azurerm-automation-account/commit/be7869dbf653be83b9895b289fa69e0f003e1609))
+
+
+### Documentation
+
+* wrap Markdown lines at 120 characters (Coalfire-CF/Actions[#375](https://github.com/Coalfire-CF/terraform-azurerm-automation-account/issues/375)) ([#113](https://github.com/Coalfire-CF/terraform-azurerm-automation-account/issues/113)) ([ad4d6a1](https://github.com/Coalfire-CF/terraform-azurerm-automation-account/commit/ad4d6a18305b185595efa86cb27ad90348b25fdd))
+
 ## [2.0.0](https://github.com/Coalfire-CF/terraform-azurerm-automation-account/compare/v1.1.3...v2.0.0) (2026-10-21)
 
 
